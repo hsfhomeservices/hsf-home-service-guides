@@ -1,2 +1,54 @@
-# hsf-home-service-guides
-Local home service guides helping US homeowners find and compare local providers.
+# HSF Home Services - Local Home Service Guides
+
+HSF Home Services publishes local home service guides to help US homeowners find and compare local providers. This repository is a public index of those guide websites, grouped below for easy reference.
+
+## Original guides
+
+- [appliancerepairmelbournefl.com](https://appliancerepairmelbournefl.com)
+- [appliancerepairvaldostaga.com](https://appliancerepairvaldostaga.com)
+- [appliancerepairhattiesburgms.com](https://appliancerepairhattiesburgms.com)
+- [appliancerepairspringdalear.com](https://appliancerepairspringdalear.com)
+- [appliancerepairjacksonmi.com](https://appliancerepairjacksonmi.com)
+- [appliancerepairmantecaca.com](https://appliancerepairmantecaca.com)
+- [appliancerepairgaithersburgmd.com](https://appliancerepairgaithersburgmd.com)
+- [electricianvistaca.com](https://electricianvistaca.com)
+- [plumbervistaca.com](https://plumbervistaca.com)
+- [electricianmissoulamt.com](https://electricianmissoulamt.com)
+- [electricianfranklintn.com](https://electricianfranklintn.com)
+- [plumbingredwoodcityca.com](https://plumbingredwoodcityca.com)
+- [plumbingshawneeks.com](https://plumbingshawneeks.com)
+- [bestplumberupland.com](https://bestplumberupland.com)
+- [fortmyersplumbingexperts.com](https://fortmyersplumbingexperts.com)
+- [electricianlawtonok.com](https://electricianlawtonok.com)
+- [electricianportcharlottefl.com](https://electricianportcharlottefl.com)
+- [plumberpocatelloid.com](https://plumberpocatelloid.com)
+- [whittierplumbingca.com](https://whittierplumbingca.com)
+- [wilmingtonroofingde.com](https://wilmingtonroofingde.com)
+- [plumbinghomesteadfl.com](https://plumbinghomesteadfl.com)
+- [appliancerepairpacificaca.com](https://appliancerepairpacificaca.com)
+- [electricianjenksok.com](https://electricianjenksok.com)
+- [electricianmalboronj.com](https://electricianmalboronj.com)
+- [electricianoremut.com](https://electricianoremut.com)
+- [plumbingcolton.com](https://plumbingcolton.com)
+- [roofingveniceca.com](https://roofingveniceca.com)
+- [waterdamagekirklandwa.com](https://waterdamagekirklandwa.com)
+- [refrigeratorrepairlamesaca.com](https://refrigeratorrepairlamesaca.com)
+- [powerfailureelectriciancinchoranchtx.com](https://powerfailureelectriciancinchoranchtx.com)
+- [flatroofrepairaliefhoustontx.com](https://flatroofrepairaliefhoustontx.com)
+- [roofleakdetectionkatytx.com](https://roofleakdetectionkatytx.com)
+- [sewerlinerepaireuclidoh.com](https://sewerlinerepaireuclidoh.com)
+
+## New guides
+
+- [georgetownplumbingpros.com](https://georgetownplumbingpros.com)
+- [pestcontrolsantafenm.com](https://pestcontrolsantafenm.com)
+- [plumbinggalvestontx.com](https://plumbinggalvestontx.com)
+- [rockfordpestcontrolil.com](https://rockfordpestcontrolil.com)
+- [temeculapestcontrolca.com](https://temeculapestcontrolca.com)
+- [appliancerepairapexnc.com](https://appliancerepairapexnc.com)
+- [fixmywasherusa.com](https://fixmywasherusa.com)
+- [tanklesswaterheaterhub.com](https://tanklesswaterheaterhub.com)
+- [electricalpanelupgradehub.com](https://electricalpanelupgradehub.com)
+- [fixmyfridgeusa.com](https://fixmyfridgeusa.com)
+- [allentownelectricianpa.com](https://allentownelectricianpa.com)
+- [northportplumbingfl.com](https://northportplumbingfl.com)
